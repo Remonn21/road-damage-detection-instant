@@ -1,0 +1,13 @@
+{
+ "model": "YOLO26s, 100 epochs on road-damage-l1ju7 version 1",
+ "classes": ["alligator", "block", "crack", "edge", "longitudinal", "pothole", "transverse"],
+ "image_size": 640,
+ "scores": {
+  "valid_mAP50-95_without_edge": 0.3011,
+  "test_mAP50-95": 0.383,
+  "test_mAP50-95_no_near_copies": 0.3761,
+  "test_precision_at_0.25": 0.6216,
+  "test_recall_at_0.25": 0.505,
+  "test_mean_iou": 0.7686
+ }
+}
