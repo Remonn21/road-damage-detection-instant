@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-surface: #111415;
+  --color-surface-lowest: #0c0f10;
+  --color-surface-low: #191c1d;
+  --color-surface-container: #1d2021;
+  --color-surface-high: #282a2b;
+  --color-on-surface: #e1e3e4;
+  --color-on-surface-variant: #b9cbbb;
+  --color-outline: #849587;
+  --color-outline-variant: #3b4b3e;
+  --color-accent: #00ff99;
+  --color-accent-hover: #00e187;
+}
+
+@utility grid-pattern {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@utility glass-card {
+  background: rgba(29, 32, 33, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(59, 75, 62, 0.3);
+}
+
+@layer base {
+  body {
+    @apply bg-surface font-sans text-on-surface antialiased;
+  }
+}
+
+/* blur is slow to repaint on phones, same fix as my portfolio */
+@media (max-width: 767px) {
+  .glass-card {
+    backdrop-filter: none;
+    background: rgba(24, 27, 28, 0.95);
+  }
+}
