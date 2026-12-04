@@ -3,7 +3,6 @@
 !/.gitignore
 !/README.md
 !/app/
-!/results/
 
 node_modules/
 dist/
