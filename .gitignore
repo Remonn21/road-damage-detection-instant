@@ -1,0 +1,13 @@
+# final work only, everything else in this folder stays on my machine
+/*
+!/.gitignore
+!/README.md
+!/app/
+!/results/
+
+node_modules/
+dist/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
